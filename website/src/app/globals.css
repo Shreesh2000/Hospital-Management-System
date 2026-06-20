@@ -1,0 +1,99 @@
+@import "tailwindcss";
+
+:root {
+  --canvas: #EFF4F6;
+  --surface: rgba(255, 255, 255, 0.45);
+  --sidebar: linear-gradient(150deg, rgba(14, 61, 72, 0.92) 0%, rgba(6, 32, 40, 0.97) 100%);
+  --sidebar-hover: rgba(255, 255, 255, 0.12);
+
+  --ink: #0F2229;
+  --whisper: #5E7D87;
+  --line: rgba(14, 61, 72, 0.12);
+
+  --signal: #0D9488;
+  --signal-muted: rgba(13, 148, 136, 0.12);
+
+  --confirm: #10B981;
+  --confirm-muted: rgba(16, 185, 129, 0.1);
+
+  --caution: #F59E0B;
+  --caution-muted: rgba(245, 158, 11, 0.1);
+
+  --alert: #EF4444;
+  --alert-muted: rgba(239, 68, 68, 0.1);
+
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+  --radius-full: 9999px;
+
+  --shadow-card: 0 4px 24px -4px rgba(14, 61, 72, 0.10), 0 1px 4px -1px rgba(14,61,72,0.06);
+  --shadow-elevated: 0 12px 40px -8px rgba(14, 61, 72, 0.18), 0 4px 8px -2px rgba(14,61,72,0.08);
+}
+
+@theme {
+  --color-canvas: var(--canvas);
+  --color-surface: var(--surface);
+  --color-ink: var(--ink);
+  --color-whisper: var(--whisper);
+  --color-line: var(--line);
+  --color-signal: var(--signal);
+  --color-signal-muted: var(--signal-muted);
+  --color-confirm: var(--confirm);
+  --color-confirm-muted: var(--confirm-muted);
+  --color-caution: var(--caution);
+  --color-caution-muted: var(--caution-muted);
+  --color-alert: var(--alert);
+  --color-alert-muted: var(--alert-muted);
+
+  --font-display: var(--font-outfit), system-ui, sans-serif;
+  --font-body: var(--font-inter), system-ui, sans-serif;
+  --font-mono: ui-monospace, monospace;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--canvas);
+  color: var(--ink);
+  font-family: var(--font-body, 'Nunito Sans', system-ui, sans-serif);
+  min-height: 100vh;
+  /* Beautiful teal mesh gradient background */
+  background-image:
+    radial-gradient(ellipse 80% 50% at 20% -10%, rgba(13, 148, 136, 0.08) 0%, transparent 60%),
+    radial-gradient(ellipse 60% 40% at 90% 90%, rgba(16, 185, 129, 0.06) 0%, transparent 60%);
+}
+
+.card {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-xl);
+  padding: 1.5rem;
+  box-shadow: var(--shadow-card);
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+}
+
+/* Keyframes */
+@keyframes fade-in {
+  from { opacity: 0; transform: translateY(8px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.animate-fade-in {
+  animation: fade-in 0.5s ease both;
+}
+
+/* Scroll-jacked Ganesha section overrides */
+.hide-navbar header {
+  opacity: 0 !important;
+  pointer-events: none !important;
+  transform: translateY(-20px) !important;
+}

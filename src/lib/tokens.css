@@ -1,0 +1,83 @@
+/* ─── MedFlow Design Tokens ─────────────────────────────────────────
+   Replicating the specific UI from the uploaded MedFlow image.
+   ──────────────────────────────────────────────────────────────────── */
+
+:root {
+  /* Canvas & Surface */
+  --canvas: #F5F7F9; 
+  --surface: rgba(255, 255, 255, 0.4); 
+  /* Light mode sidebar: dark teal/green glass gradient as in the MedFlow pic */
+  --sidebar: linear-gradient(180deg, rgba(14, 61, 72, 0.85) 0%, rgba(6, 32, 40, 0.95) 100%); 
+  --sidebar-hover: rgba(255, 255, 255, 0.1); 
+  
+  --ink: #111827; 
+  --whisper: #6B7280; 
+  --line: rgba(255, 255, 255, 0.6); 
+
+  /* Semantic */
+  --signal: #14B8A6;        /* Bright Teal accent */
+  --signal-muted: rgba(20, 184, 166, 0.1); 
+  
+  --confirm: #10B981;       /* Green for confirmed status */
+  --confirm-muted: #D1FAE5; /* Light green background for pill */
+  
+  --caution: #F59E0B;       /* Amber for pending status */
+  --caution-muted: #FEF3C7; /* Light amber background for pill */
+  
+  --alert: #EF4444;         /* Red for alerts/notifications */
+  --alert-muted: #FEE2E2;
+
+  /* Shadows & Glass */
+  --shadow-card: 0 10px 40px -10px rgba(0,0,0,0.08); /* Soft diffuse shadow */
+  --glass-blur: blur(24px); /* Strong blur for glassmorphism */
+
+  /* Radii */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 20px;
+  --radius-full: 9999px;
+
+  /* Spacing scale */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-16: 64px;
+
+  /* Typography sizes */
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.25rem;
+  --text-2xl: 1.5rem;
+  --text-3xl: 1.875rem;
+}
+
+[data-theme="dark"] {
+  /* MediCore Dark Mode Aesthetic */
+  --canvas: #1A1D24; /* Deep slate background */
+  --surface: #242933; /* Elevated dark cards */
+  --sidebar: #1A1D24; /* Solid dark sidebar */
+  --sidebar-hover: #1B3B3D; /* Dark teal for active item */
+  
+  --ink: #F9FAFB;
+  --whisper: #9CA3AF;
+  --line: #374151;
+
+  --signal: #2DD4BF; /* Glowing teal */
+  --confirm: #34D399;
+  --confirm-muted: rgba(52, 211, 153, 0.2);
+  --caution: #FBBF24;
+  --caution-muted: rgba(251, 191, 36, 0.2);
+  --alert: #F87171;
+  --alert-muted: rgba(248, 113, 113, 0.2);
+
+  --shadow-card: 0 4px 20px -2px rgba(0, 0, 0, 0.5); /* Stronger shadow for depth */
+}
